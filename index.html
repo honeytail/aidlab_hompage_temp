@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIDLAB | 준비 중</title>
+  <style>
+    :root {
+      --bg-a: #f6f9ff;
+      --bg-b: #eef7f2;
+      --text: #0f172a;
+      --muted: #475569;
+      --card: #ffffff;
+      --line: #dbe3ef;
+      --accent: #0ea5e9;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Noto Sans KR", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(1200px 700px at 10% -10%, #d8ecff 0%, transparent 60%),
+        radial-gradient(1000px 600px at 110% 120%, #d8f7df 0%, transparent 55%),
+        linear-gradient(160deg, var(--bg-a), var(--bg-b));
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+    .card {
+      width: min(760px, 100%);
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 40px 28px;
+      box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+      text-align: center;
+    }
+    .tag {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: #075985;
+      background: #e0f2fe;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.15;
+    }
+    p {
+      margin: 0;
+      font-size: clamp(15px, 2.2vw, 18px);
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    .dot {
+      color: var(--accent);
+      animation: blink 1.2s infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: .2; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="tag">AIDLAB</div>
+    <h1>홈페이지 준비 중<span class="dot">.</span></h1>
+    <p>더 나은 모습으로 곧 찾아뵙겠습니다.<br>잠시만 기다려 주세요.</p>
+  </main>
+</body>
+</html>
